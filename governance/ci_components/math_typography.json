@@ -1,0 +1,17 @@
+{
+  "contract_id": "GCL-CIR-001",
+  "version": "1.0.0",
+  "component_id": "math_typography",
+  "owner": "MATHCERT editorial infrastructure",
+  "paths": {
+    "exact": [
+      "tests/test_math_markdown_gate.py"
+    ],
+    "prefixes": [],
+    "test_prefixes": []
+  },
+  "depends_on": [],
+  "checks": [
+    "certify-source-and-security"
+  ]
+}
