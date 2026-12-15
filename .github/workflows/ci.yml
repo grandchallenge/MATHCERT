@@ -64,6 +64,10 @@ jobs:
           printf '%s\n' "$status" > diagnostics/lake-build.status
           cat diagnostics/lake-build.log
           exit 0
+      - name: Validate changed mathematical Markdown
+        run: |
+          python ci/math_markdown_transition.py
+          python -m unittest discover -s tests -p test_math_markdown_gate.py -v
       - name: Run certification checks
         shell: bash
         env:
