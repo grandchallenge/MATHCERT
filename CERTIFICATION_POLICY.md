@@ -121,3 +121,5 @@ Level 3: Lean definitions and Frankl statement.
 Level 4: Lean-checked small lemmas and verifier semantics.
 Level 5: not expected for the full conjecture; possible for restricted cases.
 ```
+
+<!-- Inert isolated incident 2709 review qualification; no claim or policy change. -->
