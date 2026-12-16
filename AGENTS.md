@@ -28,3 +28,5 @@ a non-authoring or independence condition, that condition must be re-evaluated.
 A changed exact subject or evidence identity requires rebinding. CI success,
 protected integration, or a predecessor-agent conclusion does not imply
 certification.
+
+<!-- Inert isolated incident 2709 control-path qualification; no instruction change. -->
