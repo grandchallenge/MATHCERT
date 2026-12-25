@@ -1,7 +1,7 @@
 /-!
 # SuperconductivityCert — Machine-Checked Certificates for the GCL Documentary
 
-Zero-`sorry`, zero-external-dependency Lean 4 formalizations of the exact
+Complete, zero-external-dependency Lean 4 formalizations of the exact
 decision certificates used in:
   - `documentary.html` (Chapters 07 & 08)
   - `laboratory.html` / `laboratory.js` (Exhibits 02, 03, and 06)
